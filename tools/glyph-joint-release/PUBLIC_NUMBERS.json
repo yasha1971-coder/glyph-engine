@@ -1,0 +1,42 @@
+{
+  "codec": {
+    "candidate": {
+      "archive_bytes": 49811654,
+      "decode_median_s": 3.450464834,
+      "n": 7
+    },
+    "candidate_wins": 0,
+    "delta_bytes": 296702,
+    "stock": {
+      "archive_bytes": 49514952,
+      "decode_median_s": 3.356027784,
+      "n": 7
+    }
+  },
+  "datasets": {
+    "CPython": {
+      "GLYPH_loaded_K10_p95_ms": 6.4156244,
+      "GLYPH_stock_first_B_bytes": 14146713,
+      "Move_r_first_B_bytes": 168327290,
+      "Move_r_loaded_K10_p95_ms": 0.7193155499999996,
+      "SDSL_first_B_bytes": 28790460,
+      "Zoekt_first_B_bytes": 86821048,
+      "no_stock_full_time_claim": true,
+      "stock_full_time_n": 1,
+      "warm_n_each": 200
+    },
+    "Git": {
+      "GLYPH_loaded_K10_p95_ms": 7.909410999999995,
+      "GLYPH_stock_first_B_bytes": 6706098,
+      "Move_r_first_B_bytes": 70923696,
+      "Move_r_loaded_K10_p95_ms": 0.44558525,
+      "SDSL_first_B_bytes": 12297598,
+      "Zoekt_first_B_bytes": 40052636,
+      "no_stock_full_time_claim": true,
+      "stock_full_time_n": 1,
+      "warm_n_each": 200
+    }
+  },
+  "profile": "pinned-index handoff; each benchmark kit independent; archive already on disk; demo download is a separate multi-corpus asset",
+  "source_trial_commit": "3224e7a432ab54f6b74b264b40b3969ab6b2b328"
+}

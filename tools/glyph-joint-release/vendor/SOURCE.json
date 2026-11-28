@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/IlyaGrebnov/libbsc",
+  "commit": "6542faafd0c235975e77e219c77f8227f770fe91",
+  "patched": false,
+  "compiler": "gcc/g++13.3.0",
+  "flags": [
+    "-O3",
+    "-march=native",
+    "-std=c++17"
+  ],
+  "OpenMP": false,
+  "binary_sha256": "48db65f74c415715688471482dfd75acb9ace9743b7c134e0d34d661eccd2a12"
+}

@@ -1,0 +1,41 @@
+{
+  "files": {
+    "chain.py": {
+      "bytes": 10213,
+      "sha256": "276a1297984bc5e1d90112ba0ce4bcd4c1449d38d9ec8ffeeba6006907e87384"
+    },
+    "convert.py": {
+      "bytes": 2980,
+      "sha256": "63bd64d4242a1cb9f95572d49b8daa328d9e778b87c961340b36977f0e01e9cf"
+    },
+    "export_release.py": {
+      "bytes": 2384,
+      "sha256": "fd93bfa90b69690091c9cc5c5f8364caac37f298ed4d67a4e844dad5c7abaff4"
+    },
+    "glyph/glyph-evidence": {
+      "bytes": 11309,
+      "sha256": "57b2a619cb748543041d5e149e27fb80af217a62f33bce41bc3fb76c780a999b"
+    },
+    "glyph/tools/index_result_v1.py": {
+      "bytes": 11519,
+      "sha256": "a8b6d2569fa1227e7593f9fe9d7839f98ac9a4874e0e8e5e769d3d9b2bf97bd8"
+    },
+    "glyph/tools/recover_search_index_v1.py": {
+      "bytes": 1548,
+      "sha256": "573ea6cd797695352b53c226eca21bec5040d3f7fa08007f7281eaa6210c5491"
+    },
+    "glyph/tools/rlbwt_container_v1.py": {
+      "bytes": 6333,
+      "sha256": "43950f3c730e6a7b351f375f537bf2761f6ed32d3ace340078f36374b3f92609"
+    },
+    "handoff.py": {
+      "bytes": 15465,
+      "sha256": "97c0908745d959c8c0a8d0da4a3e273a4fc65e07cf1dcb51dbce69c0d99bb297"
+    },
+    "registry.py": {
+      "bytes": 11356,
+      "sha256": "e617354b9229ee322f84d2f475c996275e6eb13513c5e1424450b58b7ee24682"
+    }
+  },
+  "source": "accepted stock-control runtime, unchanged"
+}
