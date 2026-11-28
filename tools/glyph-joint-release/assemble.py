@@ -21,6 +21,11 @@ def main():
         shutil.copytree(a.accepted_run/'deliveries'/f'{ds}-stock-control',delivery)
         spec=json.loads((delivery/'TRUSTED.json').read_bytes());assert spec['packer']=='stock'
         assert sha(delivery/'bsc-decoder')=='48db65f74c415715688471482dfd75acb9ace9743b7c134e0d34d661eccd2a12'
+        snapshot=json.loads((HERE/'accepted_runtime/SOURCE_MANIFEST.json').read_bytes())['files']
+        for name,record in snapshot.items():
+            source=delivery/name if name=='handoff.py' else a.accepted_run/'payloads'/f'{ds}-stock'/'kit'/name
+            assert sha(HERE/'accepted_runtime'/name)==record['sha256']
+            assert sha(source)==record['sha256'],(ds,name,'runtime differs from committed source')
         req=stage/'requests'/f'{ds}.json';req.parent.mkdir(exist_ok=True)
         shutil.copyfile(a.accepted_run/'requests'/f'{ds}-primary.json',req)
         cap=stage/'fixtures'/f'{ds}-capsule.json';cap.parent.mkdir(exist_ok=True)
