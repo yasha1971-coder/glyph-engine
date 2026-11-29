@@ -1,0 +1,8 @@
+{
+  "file_only_receiver_first_raw_bytes": 615209,
+  "independent_pin_bytes": 64,
+  "manifest_bytes": 594760,
+  "prepared_receiver_finding_bytes": 231,
+  "profile": "Logical bytes; source file already pinned locally. User demo download is separate.",
+  "toolkit_raw_bytes": 20154
+}

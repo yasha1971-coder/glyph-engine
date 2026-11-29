@@ -1,0 +1,38 @@
+{
+  "chain_capsule_sha256": "9b5d3dde1f5e92def17b2c2961857a776f51c3bcfccdcf0d9970734643f60c0a",
+  "file_bytes": 823,
+  "file_sha256": "cf31461430eb50d993ae6a9ef99de050c498af019a4efccf1b305045c415e8e6",
+  "finding_sha256": "e79de6ad65cd69d11a438e9533ed19b84e8f5eb41403d69dc40f122eee8b450f",
+  "guard_sha256": "ba0e161dc5376e2f2df609bbe2c02b091e01b6fcc7d598fc1e8e8e18b3f4e2d8",
+  "legacy_sha256": "440a6259f53895df45951ab58be703561bfbb66eb9ebe421e94a576d8d58001f",
+  "manifest_sha256": "89605b49c1ded32cb0eb04d1eebabc07fd5a06aaa460c4d9bcb7d03ad6b3d8c2",
+  "offset": 338,
+  "path": "compat/msvc.h",
+  "query_hex": "414c4c4f435f47524f57",
+  "toolkit_files": {
+    "CHECKSUMS.sha256": {
+      "bytes": 401,
+      "sha256": "1dd5e9fdf014f849cfd553adc0271ab581658c09eff3ee4008fd734957bb6043"
+    },
+    "LICENSE": {
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "README.txt": {
+      "bytes": 166,
+      "sha256": "fc21e58ed9d93f336553a1d252769bb7e0a0a65811eac8990cb059b17a49c7fd"
+    },
+    "SOURCE.json": {
+      "bytes": 254,
+      "sha256": "4ea5fdc413b9ca26559a12f63fd411ae631bab5b769469a910c8b804ddbc678a"
+    },
+    "replay_evidence_v1.py": {
+      "bytes": 1478,
+      "sha256": "440a6259f53895df45951ab58be703561bfbb66eb9ebe421e94a576d8d58001f"
+    },
+    "verify_finding.py": {
+      "bytes": 6295,
+      "sha256": "ba0e161dc5376e2f2df609bbe2c02b091e01b6fcc7d598fc1e8e8e18b3f4e2d8"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "accepted_chain_handoff_commit": "37d5e60604b4d132ebe7e1ad4bfe67584e165bc8",
+  "accepted_single_finding_commit": "e0ded3dacda9aca25a777d41cbf13d66cccbfffd",
+  "byte_verifier_unchanged": true,
+  "commit": "cf8e8bd3e36eee10c8d0fb91d065dd61dc343cab",
+  "guard_unchanged": true,
+  "legacy_source_commit": "5fb6fb0c7d825a1070c7d48f70d6533f7e10cd28",
+  "release_candidate": "glyph05-user-linux-x86_64"
+}

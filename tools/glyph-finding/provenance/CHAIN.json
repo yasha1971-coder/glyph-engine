@@ -1,0 +1,23 @@
+{
+  "author_tmp_artifacts_available": false,
+  "count_verified_by_No5": false,
+  "native_global_offset": 3783252,
+  "origin": "Preserved control chain executed from the final accepted archive; local raw execution logs are not part of this download.",
+  "original_reported_count": 252,
+  "selected_match_ordinal0": 0,
+  "source_artifact_sha256": {
+    "SOURCE_COMMIT.json": "522bdd0bd91d5be0780619587b29d49834ad63c89f86c9deaecd4d72d883fd4f",
+    "caller.receipt.json": "78d267e27bd20133a28e04bc8836a5451bcc7422a4389a93845044f812b39e30",
+    "chain.stdout": "4d104d7e6fc937a29f2ab4eda0f5c6ee8cdd97dab7afb71c915a1338d93ea1c2",
+    "index-result.json": "48bad314954e20de8e9750058c0988e960fb7b6e2763db21bdc41a4bebf6da80",
+    "query.bin": "4c75110ca5187b28c77a15c50ef0ce8475ed20ce498ed6919d74079cdd94c30c",
+    "registry-result.json": "548f13e446ec3d2324857782f89c93bc9baf9c686570511831efe0fa5e97b2dc",
+    "result-capsule.json": "9b5d3dde1f5e92def17b2c2961857a776f51c3bcfccdcf0d9970734643f60c0a",
+    "workflow.RESULT.json": "6117580518370803c0246508d67fc16327520b855863030b562b005c1a1c809a"
+  },
+  "source_capsule_sha256": "9b5d3dde1f5e92def17b2c2961857a776f51c3bcfccdcf0d9970734643f60c0a",
+  "source_release_archive_sha256": "ab9537ad538cf19cf3bbf8ed9aeff761c367c668ef0916f74c4c179fae15ff3f",
+  "source_release_commit": "4cda3c8948c8fb019abe787e02f5b46be4e96076",
+  "source_release_tag": "glyph-01-02-03-04-24-v0.1.0-rc1",
+  "source_release_url": "https://github.com/yasha1971-coder/glyph-engine/releases/tag/glyph-01-02-03-04-24-v0.1.0-rc1"
+}

@@ -1,0 +1,9 @@
+{
+  "commit": "683c54c999c301c2cd6f715c411407c413b1d84e",
+  "file_bytes": 823,
+  "file_sha256": "cf31461430eb50d993ae6a9ef99de050c498af019a4efccf1b305045c415e8e6",
+  "included_example_file": "compat/msvc.h",
+  "license": "Git-COPYING.txt",
+  "project": "Git",
+  "source": "Previously admitted public Git selection, with exact document hashes in trusted/documents.json."
+}

@@ -1,0 +1,101 @@
+{
+  "accepted_asset": "glyph05-user-linux-x86_64.tar.gz",
+  "accepted_asset_bytes": 180753,
+  "accepted_asset_sha256": "a101c9d344478855b61a3c14d964484dce9596884e21f594ad27a40421337d73",
+  "archived_tested_snapshot": "cf8e8bd3e36eee10c8d0fb91d065dd61dc343cab",
+  "base_public_commit": "4cda3c8948c8fb019abe787e02f5b46be4e96076",
+  "delivered_source_files": {
+    "README_RU.md": {
+      "bytes": 6471,
+      "sha256": "3199b0fc1d0391a1933ccdfce0dec439485aec253fae9b9d1012856ff30108c7"
+    },
+    "TRANSFER_SIZES.json": {
+      "bytes": 289,
+      "sha256": "e90f1bf2d8749491d22b2dce5feed6c0cc7f60a30b5ae5bec668e448eeae06e7"
+    },
+    "demo.py": {
+      "bytes": 6848,
+      "sha256": "fda1672bdda5d97bbee066d1a1bddd22c408853b78be7fd2b84c251210c362c3"
+    },
+    "example-source/compat/msvc.h": {
+      "bytes": 823,
+      "sha256": "cf31461430eb50d993ae6a9ef99de050c498af019a4efccf1b305045c415e8e6"
+    },
+    "examples/chain-capsule.json": {
+      "bytes": 2554,
+      "sha256": "9b5d3dde1f5e92def17b2c2961857a776f51c3bcfccdcf0d9970734643f60c0a"
+    },
+    "extract_finding.py": {
+      "bytes": 3661,
+      "sha256": "3bcbdcac368a1c60d2eaebf701ad5112423588708a0d47f26b49b4ec93d68770"
+    },
+    "licenses/CORPUS_SOURCE.json": {
+      "bytes": 381,
+      "sha256": "5c47fe6f0ad6ca16d8f11eae745b41faf36c39c62e7f25466f55f3e6b8559733"
+    },
+    "licenses/Git-COPYING.txt": {
+      "bytes": 18765,
+      "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"
+    },
+    "meta/DEMO_PINS.json": {
+      "bytes": 1505,
+      "sha256": "501fa4d64c9c058d4fdf9f3c9807d6e12c66dcb319911aa0b50cff36a22398b6"
+    },
+    "packets/from-chain/finding.json": {
+      "bytes": 152,
+      "sha256": "e79de6ad65cd69d11a438e9533ed19b84e8f5eb41403d69dc40f122eee8b450f"
+    },
+    "packets/from-chain/finding.json.sha256": {
+      "bytes": 79,
+      "sha256": "6b18c425217578a485c30184a1963ed345010d3107b5f14b09fba25647917986"
+    },
+    "packets/standalone/finding.json": {
+      "bytes": 152,
+      "sha256": "e79de6ad65cd69d11a438e9533ed19b84e8f5eb41403d69dc40f122eee8b450f"
+    },
+    "packets/standalone/finding.json.sha256": {
+      "bytes": 79,
+      "sha256": "6b18c425217578a485c30184a1963ed345010d3107b5f14b09fba25647917986"
+    },
+    "provenance/CHAIN.json": {
+      "bytes": 1565,
+      "sha256": "d9ec7cff28a088fa2b0b63219b086616cccb69c9945bf6d93f871e9b5f3f51c6"
+    },
+    "toolkit/CHECKSUMS.sha256": {
+      "bytes": 401,
+      "sha256": "1dd5e9fdf014f849cfd553adc0271ab581658c09eff3ee4008fd734957bb6043"
+    },
+    "toolkit/LICENSE": {
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "toolkit/README.txt": {
+      "bytes": 166,
+      "sha256": "fc21e58ed9d93f336553a1d252769bb7e0a0a65811eac8990cb059b17a49c7fd"
+    },
+    "toolkit/SOURCE.json": {
+      "bytes": 254,
+      "sha256": "4ea5fdc413b9ca26559a12f63fd411ae631bab5b769469a910c8b804ddbc678a"
+    },
+    "toolkit/replay_evidence_v1.py": {
+      "bytes": 1478,
+      "sha256": "440a6259f53895df45951ab58be703561bfbb66eb9ebe421e94a576d8d58001f"
+    },
+    "toolkit/verify_finding.py": {
+      "bytes": 6295,
+      "sha256": "ba0e161dc5376e2f2df609bbe2c02b091e01b6fcc7d598fc1e8e8e18b3f4e2d8"
+    },
+    "trusted/documents.json": {
+      "bytes": 594760,
+      "sha256": "89605b49c1ded32cb0eb04d1eebabc07fd5a06aaa460c4d9bcb7d03ad6b3d8c2"
+    },
+    "trusted/manifest.sha256": {
+      "bytes": 64,
+      "sha256": "d7ebe47215e9c7b1ba9623c2e106e5ef06ce9b1a2a5693a2f02fd1700b5b99a4"
+    }
+  },
+  "generated_source_metadata": "packaging/accepted_SOURCE_COMMIT.json",
+  "generated_source_metadata_sha256": "5e0e30fbb34f53e0b1df06cf81767a6ef190db8ed43c585df73bd4d8a5758952",
+  "mapping_note": "The accepted user archive is unchanged. This public directory contains every delivered source/data member byte-for-byte. SOURCE_COMMIT.json inside the asset retains the tested snapshot identifier; local QA/private experimental history is not imported.",
+  "schema": "glyph05-source-asset-map-v1"
+}
