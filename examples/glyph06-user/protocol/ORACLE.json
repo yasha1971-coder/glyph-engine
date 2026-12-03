@@ -1,0 +1,119 @@
+{
+  "counts": {
+    "FIXME": 20,
+    "FIXME: should report an error at this": 1,
+    "GLYPH06_ABSENT_20261203_54f76ef7e9924daa": 0
+  },
+  "matches": {
+    "FIXME": [
+      [
+        "openssl-3.1.2/apps/ocsp.c",
+        39272,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/asn1/tasn_enc.c",
+        7267,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/asn1/tasn_enc.c",
+        8526,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/asn1/tasn_utl.c",
+        7469,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/asn1/tasn_utl.c",
+        7643,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/bio/bss_conn.c",
+        16577,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/bio/bss_dgram.c",
+        15997,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/cms/cms_kari.c",
+        7427,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/engine/eng_dyn.c",
+        16620,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/evp/bio_ok.c",
+        12233,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/evp/evp_local.h",
+        1669,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/provider_core.c",
+        46462,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/txt_db/txt_db.c",
+        4157,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/ui/ui_openssl.c",
+        9219,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/crypto/x509/v3_san.c",
+        21511,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/doc/man1/openssl-ts.pod.in",
+        19952,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/include/openssl/engine.h",
+        34594,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/include/openssl/ts.h",
+        12085,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/ssl/statem/statem_clnt.c",
+        69005,
+        "FIXME"
+      ],
+      [
+        "openssl-3.1.2/util/perl/TLSProxy/Record.pm",
+        5046,
+        "FIXME"
+      ]
+    ],
+    "FIXME: should report an error at this": [
+      [
+        "openssl-3.1.2/apps/ocsp.c",
+        39272,
+        "FIXME: should report an error at this"
+      ]
+    ],
+    "GLYPH06_ABSENT_20261203_54f76ef7e9924daa": []
+  }
+}

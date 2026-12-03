@@ -1,0 +1,13 @@
+{
+  "source_experiment_commit": "58e0d29767fe447260800ee7a6e5ab057eb04438",
+  "core_release_commit": "4cda3c8948c8fb019abe787e02f5b46be4e96076",
+  "unchanged_glyph_six_sha256": "54f76ef7e9924daa471c237f381ef10c8947516e10f8997d0b44b28c0e581107",
+  "mode": "standalone No6 short correctness only",
+  "speed_benchmark_repeated": false,
+  "included_expected_counts": [
+    0,
+    1,
+    20
+  ],
+  "public_files_only": true
+}

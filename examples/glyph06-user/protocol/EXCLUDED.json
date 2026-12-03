@@ -1,0 +1,330 @@
+{
+  "archive": "openssl-3.1.2.zip",
+  "archive_bytes": 18626712,
+  "archive_sha256": "c2722c5864e7c0cfb7fdd08c84ef183ee1e891dc9d3cb0d29932a5b8542dc566",
+  "files": [
+    {
+      "bytes": 916,
+      "path": "openssl-3.1.2/apps/insta.ca.crt",
+      "sha256": "31fb4dc8ab70961945c54b4b086c06513a576517dcc769ca2bf24ae994dfdb96"
+    },
+    {
+      "bytes": 17042,
+      "path": "openssl-3.1.2/doc/life-cycles/lifecycles.ods",
+      "sha256": "8b62ecc18b7179f9cadfdf97cf64f02cb31b45262cd9e14237a9128bfe5f1515"
+    },
+    {
+      "bytes": 81349,
+      "path": "openssl-3.1.2/doc/man7/img/cipher.png",
+      "sha256": "93f1384f1036212f7fd97844fc7121feea5554f5311cb9a6f5f8df21656afa21"
+    },
+    {
+      "bytes": 56894,
+      "path": "openssl-3.1.2/doc/man7/img/digest.png",
+      "sha256": "60b2276ed8b5bcecbd3109d0d2fc379e0989ca84a01000ac26ae716270e1a1b8"
+    },
+    {
+      "bytes": 22285,
+      "path": "openssl-3.1.2/doc/man7/img/kdf.png",
+      "sha256": "32a0ee5e593209ee8547acf4ac4ebe1059ce2276e70a35b094f0531c84a6291f"
+    },
+    {
+      "bytes": 42741,
+      "path": "openssl-3.1.2/doc/man7/img/mac.png",
+      "sha256": "d201068d30ed1957d9f0525c496f344690de16361f43f4f5537033bc0e3743ad"
+    },
+    {
+      "bytes": 148963,
+      "path": "openssl-3.1.2/doc/man7/img/pkey.png",
+      "sha256": "a57d6b054da1f4f5a2213a79949282efa84ea7d4fc8e116ac0d52355955d430d"
+    },
+    {
+      "bytes": 30526,
+      "path": "openssl-3.1.2/doc/man7/img/rand.png",
+      "sha256": "76a6e86297c8aa8c816d492132f8bc5497d5b64db517f0763d8cdc5dbb1077d1"
+    },
+    {
+      "bytes": 118,
+      "path": "openssl-3.1.2/test/certs/embeddedSCTs1.tlssct",
+      "sha256": "a0fe690d38b1e7ff9dce9a784d376fdcf0a1b19b1f307caed4c97bcec97f984b"
+    },
+    {
+      "bytes": 1568,
+      "path": "openssl-3.1.2/test/certs/v3-certs-RC2.p12",
+      "sha256": "256b253deda40a5b7fdc25516675879ecba95e0a60baebda65c3cf0e820d846e"
+    },
+    {
+      "bytes": 1568,
+      "path": "openssl-3.1.2/test/certs/v3-certs-TDES.p12",
+      "sha256": "0e8abdb7bb893639631bdde642b93036a51df8f754664664948223be9600cdcb"
+    },
+    {
+      "bytes": 4,
+      "path": "openssl-3.1.2/test/d2i-tests/bad-int-pad0.der",
+      "sha256": "5a3e80a37915b1601c363acd1601df7ef257d5d32c664004a2ec0484a4f60628"
+    },
+    {
+      "bytes": 7,
+      "path": "openssl-3.1.2/test/d2i-tests/bad_bio.der",
+      "sha256": "c97dd4bd64cefe9afe373e85e052d1031350d778625ba7c9f07b8809a2fa4bec"
+    },
+    {
+      "bytes": 1007,
+      "path": "openssl-3.1.2/test/d2i-tests/bad_cert.der",
+      "sha256": "9a276c10a8310be1543dc31f44547484a14f10589e7b99ec90ed0b23a3da8b5e"
+    },
+    {
+      "bytes": 6,
+      "path": "openssl-3.1.2/test/d2i-tests/high_tag.der",
+      "sha256": "d27f2ac42b8829b1860c6e1b13adda9974d680f8c385633216e7c4630af38939"
+    },
+    {
+      "bytes": 3,
+      "path": "openssl-3.1.2/test/d2i-tests/int0.der",
+      "sha256": "27c481628200c5ed2467af54a9a4128daede2cd8afe1acc2670a104645381067"
+    },
+    {
+      "bytes": 138,
+      "path": "openssl-3.1.2/test/recipes/20-test_dhparam_data/pkcs3-2-1024.der",
+      "sha256": "829d6ece1e121488a60aaa913045072510be125ffe01e13c1f58a2ded32082e7"
+    },
+    {
+      "bytes": 268,
+      "path": "openssl-3.1.2/test/recipes/20-test_dhparam_data/pkcs3-2-2048.der",
+      "sha256": "714e72ecdb73bff435fc3db471aaebe862a74f0e13a2fa62efe93398df1e8239"
+    },
+    {
+      "bytes": 138,
+      "path": "openssl-3.1.2/test/recipes/20-test_dhparam_data/pkcs3-5-1024.der",
+      "sha256": "f575a0e0993a7285cfaad894f603000e37494f309b9b8acea8b69b61c862bae0"
+    },
+    {
+      "bytes": 319,
+      "path": "openssl-3.1.2/test/recipes/20-test_dhparam_data/x942-0-1024.der",
+      "sha256": "ccb21281df4a86a6c08f0eb7e846a668e96fdb3d9c68d50b9692621902168647"
+    },
+    {
+      "bytes": 327,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/DH.priv.der",
+      "sha256": "afca6c453263863e9c2b382efe0dd01cc3d60dad1e3e11dafbdbaea5b34f68ef"
+    },
+    {
+      "bytes": 557,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/DH.pub.der",
+      "sha256": "fa01518e1ab1dc6071db5ec34c7fb0c09af0e333f2ddf1d66657ab69c2a85ce3"
+    },
+    {
+      "bytes": 617,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/DSA.priv.der",
+      "sha256": "8e15cf56e7a07448dc991ba70db07ba857ac187312b7a6004fe3c1d969301f83"
+    },
+    {
+      "bytes": 842,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/DSA.pub.der",
+      "sha256": "2ed2ce3f3206a101c1cb3b4b50d0cd343dfa3a051464cebe2be78ae8ac15cfb9"
+    },
+    {
+      "bytes": 138,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/EC.priv.der",
+      "sha256": "bb0923123f40e0d3faa5ceb8733b63c892e573352bc59d949cad919179931bf5"
+    },
+    {
+      "bytes": 91,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/EC.pub.der",
+      "sha256": "7e66a28d34cd468dce6dc90bfa4721eaf5d04db068d3c2155fb15e4f521ab854"
+    },
+    {
+      "bytes": 48,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/ED25519.priv.der",
+      "sha256": "06ceb2d515aec734d9d42561d1f7f467f53926837e85229814fcf218056240ae"
+    },
+    {
+      "bytes": 44,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/ED25519.pub.der",
+      "sha256": "06e3fd8fda29bb60ab59557de61edb0aecdb231134be30e75b455f8e1b792fa9"
+    },
+    {
+      "bytes": 73,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/ED448.priv.der",
+      "sha256": "b0e56afb312183ae211b283933b0ee57ce046376b328592d6808b7e692bd092f"
+    },
+    {
+      "bytes": 69,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/ED448.pub.der",
+      "sha256": "2391990aa611e5e333a6a37af8921d263faab93b55ea293bc124a7bbab5ebc61"
+    },
+    {
+      "bytes": 70,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/RSA.priv.der",
+      "sha256": "6b0aa8733e437212fbbc449c422d79ab69bea38a59fafac439b48af08cf515c9"
+    },
+    {
+      "bytes": 34,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/RSA.pub.der",
+      "sha256": "9fc284f14cb444682b5857ea097ba94739833fadbcd1e8e62c546669dd67c080"
+    },
+    {
+      "bytes": 48,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/X25519.priv.der",
+      "sha256": "1a42281432fa72d79107ee6d16e9be028a703b63418de1c096baf4691ad4cef9"
+    },
+    {
+      "bytes": 44,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/X25519.pub.der",
+      "sha256": "291c5293e030452a599851a7c7298f3f16c3ff1bdfafcb598927f2631f9fa641"
+    },
+    {
+      "bytes": 72,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/X448.priv.der",
+      "sha256": "5887a078b07c324dddf1dfd74be90767ee68bbd8a7e09124344690b525203b25"
+    },
+    {
+      "bytes": 68,
+      "path": "openssl-3.1.2/test/recipes/30-test_evp_pkey_provided/X448.pub.der",
+      "sha256": "af2711a4fba3c098dd4b6f8f6c8de06acdd43f30c048183ca646463bdf49be5b"
+    },
+    {
+      "bytes": 424,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_client_data/client.csr",
+      "sha256": "9c2a4426b285006d617564c2b0895d5db53c2b42be3c1091331a24b2b75e6050"
+    },
+    {
+      "bytes": 615,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_msg_data/pkcs10.der",
+      "sha256": "22befa1535933968ad4e949e6c3eab31962da427e9c44c7af929d124ee0577f6"
+    },
+    {
+      "bytes": 2107,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_protect_data/IP_PBM.der",
+      "sha256": "1337dafb8f4892871f114aa67ae5d9dde1197e652020cd10816a80ddf10014b1"
+    },
+    {
+      "bytes": 968,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_protect_data/IR_protected.der",
+      "sha256": "d299accee7792d56a962599d50caa51c283bc67ef1a290dd439e6b95d5151fa4"
+    },
+    {
+      "bytes": 838,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_protect_data/IR_unprotected.der",
+      "sha256": "59bce95e1b9ea16b60757bbe0a38ddff8c9d6afb6df32462b8d1a6cb44c0a19c"
+    },
+    {
+      "bytes": 420,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_server_data/CR_protected_PBM_1234.der",
+      "sha256": "9c0bce4d0113e47923230f769c6c190159a1cccbfc150a64d8013fe39f07344c"
+    },
+    {
+      "bytes": 1801,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_vfy_data/IP_waitingStatus_PBM.der",
+      "sha256": "74d171fb4a79211253d256b873156d1336bd9603faf2e1901353a488ae9aa9da"
+    },
+    {
+      "bytes": 968,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_vfy_data/IR_protected.der",
+      "sha256": "d299accee7792d56a962599d50caa51c283bc67ef1a290dd439e6b95d5151fa4"
+    },
+    {
+      "bytes": 1087,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_vfy_data/IR_protected_0_extraCerts.der",
+      "sha256": "27b9c6aae65a44d15cb06942e75775bb7b01a69dea323c1a44a4efef8b53ead9"
+    },
+    {
+      "bytes": 2833,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_vfy_data/IR_protected_2_extraCerts.der",
+      "sha256": "b16d78cde5def68f00510f0f77079d0e2e3ac746eeb7e6d23886c9b3975444fb"
+    },
+    {
+      "bytes": 1098,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_vfy_data/IR_rmprotection.der",
+      "sha256": "2052f954e840b46287100473b0cf5ef40c1bfb8a86b4631345cf9a49dab47da1"
+    },
+    {
+      "bytes": 838,
+      "path": "openssl-3.1.2/test/recipes/65-test_cmp_vfy_data/IR_unprotected.der",
+      "sha256": "59bce95e1b9ea16b60757bbe0a38ddff8c9d6afb6df32462b8d1a6cb44c0a19c"
+    },
+    {
+      "bytes": 102400,
+      "path": "openssl-3.1.2/test/recipes/80-test_cmp_http_data/Mock/random.bin",
+      "sha256": "e30977051aac28cb24ad0c87bfaac81c112142e73b58dce08f516d521d2a615d"
+    },
+    {
+      "bytes": 5475,
+      "path": "openssl-3.1.2/test/recipes/80-test_cmp_http_data/Mock/signer.p12",
+      "sha256": "11ca9bc9bba8026be17633116d0fadb5305b2a0ea5fde9920ac7c0970fc4adef"
+    },
+    {
+      "bytes": 1524,
+      "path": "openssl-3.1.2/test/recipes/80-test_cms_data/bad_signtime_attr.cms",
+      "sha256": "7da2739357a00c521d50448d09271a9615991c3985873af70e29911b67474009"
+    },
+    {
+      "bytes": 1549,
+      "path": "openssl-3.1.2/test/recipes/80-test_cms_data/ct_multiple_attr.cms",
+      "sha256": "7db793f1fbd85ab26b2cf4afcbf0f0124f7889f27fe40e9a44f9a5bbaaeff54b"
+    },
+    {
+      "bytes": 1496,
+      "path": "openssl-3.1.2/test/recipes/80-test_cms_data/no_ct_attr.cms",
+      "sha256": "fe0e7e689e517de9cccb72ea58bc6556434893f4825fd1427295954dc273c276"
+    },
+    {
+      "bytes": 1473,
+      "path": "openssl-3.1.2/test/recipes/80-test_cms_data/no_md_attr.cms",
+      "sha256": "c315c9d4b3bd3fd4994633b5cf4da218e55d7d2b57e96cc69744da4d699d2ccc"
+    },
+    {
+      "bytes": 82,
+      "path": "openssl-3.1.2/test/recipes/80-test_cmsapi_data/encryptedData.der",
+      "sha256": "2edac66c624b5d60a9f3e38cda7735ab7a74b5a6a853d0706b4b87ebfc5c248a"
+    },
+    {
+      "bytes": 59,
+      "path": "openssl-3.1.2/test/recipes/80-test_tsa_data/all-zero.tsq",
+      "sha256": "321f1b035d4ab64a6097a343d7c7eec6d001db646fd745558f8fd3e1bd0ae44f"
+    },
+    {
+      "bytes": 4981,
+      "path": "openssl-3.1.2/test/recipes/80-test_tsa_data/sectigo-all-zero.tsr",
+      "sha256": "9eedb50cae7a4d8a432d7e0e4ed6ac569213d0c04a96a93c5e632785ef6f5c99"
+    },
+    {
+      "bytes": 308,
+      "path": "openssl-3.1.2/test/recipes/90-test_store_data/testrsa.msb",
+      "sha256": "fd761106ac86b38cd70db7a554bb5f007fbb2b542e415c5da522d813389d9e7a"
+    },
+    {
+      "bytes": 348,
+      "path": "openssl-3.1.2/test/recipes/90-test_store_data/testrsa.pvk",
+      "sha256": "4031ada584a78e6485a987c59416834425fa4e4de7ecb38fc4a4495d16f627d6"
+    },
+    {
+      "bytes": 108,
+      "path": "openssl-3.1.2/test/recipes/91-test_pkey_check_data/dsapub_noparam.der",
+      "sha256": "bab822325da68b434c433d1b1a7e0727630428ac25ded84dce3cdd6a67578fbc"
+    },
+    {
+      "bytes": 1517,
+      "path": "openssl-3.1.2/test/recipes/ocsp-response.der",
+      "sha256": "b1ba480f408687f10f9641a3422b2e51b9a425b76989825dec272cb637a3909c"
+    },
+    {
+      "bytes": 2519,
+      "path": "openssl-3.1.2/test/shibboleth.pfx",
+      "sha256": "f0e2ba3dbff295a1d8490d34a3bf153b3a51a28bfe5c59fb02eb175a69a23fb7"
+    },
+    {
+      "bytes": 8000,
+      "path": "openssl-3.1.2/test/smcont.bin",
+      "sha256": "66cb7d8f3c6e003a1ebd1c1bfba2191eabb7bf00394501554b07903fe900ec64"
+    },
+    {
+      "bytes": 1277,
+      "path": "openssl-3.1.2/test/testrsa_withattrs.der",
+      "sha256": "6290c1e22df082191416e2827971a21084d0e452bfce1f752c28b412ad1fb585"
+    }
+  ],
+  "files_count": 64,
+  "reason": "contains NUL; unsupported by released GLYPH sentinel profile",
+  "source_bytes": 556115
+}

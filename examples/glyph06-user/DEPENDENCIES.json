@@ -1,0 +1,55 @@
+{
+  "platform": "Ubuntu24.04 Linux x86-64",
+  "python": "3.12.3",
+  "programs": {
+    "glyph": {
+      "path": "tools/glyph/build/rlbwt_full_query_locate_server_v1",
+      "bytes": 1890960,
+      "sha256": "c0bea7f0db0c23bb88022c564503e99754c8bdf022bffc94b6bacdd9f506dd95",
+      "ldd_exit": 1,
+      "ldd": "\tnot a dynamic executable\n"
+    },
+    "glyph-cli": {
+      "path": "tools/glyph/glyph-search",
+      "bytes": 9455,
+      "sha256": "134ba2067c39baab6d25975694e3fa5d9c143f1c6ae30f222aa60fa1cb4b7d87",
+      "ldd_exit": 1,
+      "ldd": "\tnot a dynamic executable\n"
+    },
+    "ugrep": {
+      "path": "tools/ugrep/bin/ugrep",
+      "bytes": 1546768,
+      "sha256": "ca6b7a980f26b3c09e552a1eca94971c9d86d778d48549a3c016ca9eb4e49513",
+      "ldd_exit": 0,
+      "ldd": "\tlinux-vdso.so.1 (0x00007ffe94f72000)\n\tlibzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x00007ba024378000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007ba02435c000)\n\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007ba024000000)\n\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007ba02432e000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007ba023c00000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007ba023f17000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007ba0245ad000)\n"
+    },
+    "zstd": {
+      "path": "bin/zstd",
+      "bytes": 1022760,
+      "sha256": "7c5468b370f7c47eda07281e3437fafc568f95d10420051e3aa522709f9342c5",
+      "ldd_exit": 0,
+      "ldd": "\tlinux-vdso.so.1 (0x00007fffc6da9000)\n\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x000077391a624000)\n\tliblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x000077391a5f2000)\n\tliblz4.so.1 => /lib/x86_64-linux-gnu/liblz4.so.1 (0x000077391a5d0000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000077391a200000)\n\t/lib64/ld-linux-x86-64.so.2 (0x000077391a743000)\n"
+    }
+  },
+  "requires": [
+    "Python3.12 stdlib",
+    "Bash",
+    "tar",
+    "gzip",
+    "sha256sum",
+    "libc6",
+    "libstdc++6",
+    "libgcc-s1",
+    "libzstd1",
+    "zlib1g",
+    "liblzma5",
+    "liblz4-1"
+  ],
+  "bundled": [
+    "GLYPH native query-server",
+    "GLYPH glyph-search Python CLI",
+    "ugrep7.8.5",
+    "zstd1.5.5"
+  ],
+  "compiler_or_network_required": false
+}

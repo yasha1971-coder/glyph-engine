@@ -1,0 +1,35 @@
+{
+  "MISS": "any incorrect output is correctness FAIL; no stable stream lead by600 is forecast MISS",
+  "N": 600,
+  "cache": "no global cache drops; fresh folders; rotated profiles; no disk-cold claim",
+  "control_cpu": 11,
+  "cpu": 0,
+  "forecast": "zero mismatches; stable GLYPH lead over stream with preparation by query600; retained winner left open",
+  "profile_order": [
+    [
+      "glyph",
+      "zstd-stream",
+      "zstd-keep"
+    ],
+    [
+      "zstd-stream",
+      "zstd-keep",
+      "glyph"
+    ],
+    [
+      "zstd-keep",
+      "glyph",
+      "zstd-stream"
+    ]
+  ],
+  "query_order": [
+    "GLYPH06_ABSENT_20261203_54f76ef7e9924daa",
+    "FIXME: should report an error at this",
+    "FIXME"
+  ],
+  "ready_definition": "GLYPH: native RLBWT rank/locate files + manifest + file map; zstd: canonical tar.zst. Ready time excludes building these artifacts; includes loading/hash checks and each decode, including one-time keep decode.",
+  "rounds": 3,
+  "source_definition": "source prep includes common extraction/hash of original ZIP subset and build/pack. Separate source-extraction and build-from-plaintext intervals recorded.",
+  "warmup": 0,
+  "zero_exit": "ugrep1 with empty stdout accepted only when complete oracle is empty, preserve exit1 in raw; other errors fail"
+}
