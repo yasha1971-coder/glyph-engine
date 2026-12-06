@@ -1,0 +1,66 @@
+{
+  "Git": {
+    "count": 252,
+    "files": 2255,
+    "offsets": [
+      3783252,
+      4424319,
+      4511489,
+      6108368,
+      6108721,
+      8996113,
+      9768129,
+      19743164,
+      20142273,
+      20905037
+    ],
+    "matches": [
+      {
+        "offset": 338,
+        "path": "compat/msvc.h"
+      },
+      {
+        "offset": 13868,
+        "path": "compat/simple-ipc/ipc-unix-socket.c"
+      },
+      {
+        "offset": 2378,
+        "path": "compat/win32/trace2_win32_process_info.c"
+      },
+      {
+        "offset": 33367,
+        "path": "git-compat-util.h"
+      },
+      {
+        "offset": 33720,
+        "path": "git-compat-util.h"
+      },
+      {
+        "offset": 3811,
+        "path": "quote.c"
+      },
+      {
+        "offset": 4573,
+        "path": "reftable/basics.h"
+      },
+      {
+        "offset": 3384,
+        "path": "t/unit-tests/t-reftable-basics.c"
+      },
+      {
+        "offset": 537,
+        "path": "trace2/tr2_tls.h"
+      },
+      {
+        "offset": 1779,
+        "path": "xdiff/xutils.h"
+      }
+    ]
+  },
+  "bsc_sha256": "48db65f74c415715688471482dfd75acb9ace9743b7c134e0d34d661eccd2a12",
+  "No6_counts": [
+    0,
+    1,
+    20
+  ]
+}

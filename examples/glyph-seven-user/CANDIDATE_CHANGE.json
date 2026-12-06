@@ -1,0 +1,11 @@
+{
+  "name": "bounded-exact-LF-memo",
+  "base_archive_sha256": "f4a32be0d261d1a000bb2160920e53b5a8560b656ae8f6f5c920f262e6b41558",
+  "base_binary_sha256": "c0bea7f0db0c23bb88022c564503e99754c8bdf022bffc94b6bacdd9f506dd95",
+  "candidate_binary_sha256": "ea6eb68f4556673464a992d449b8f91fe145121010208844a71b1ece9e8bf347",
+  "source_sha256": "d53b22df62334f17c1f5f9c729b0f2afac470067f240677fceb078d46931a6d0",
+  "patch_sha256": "4ff2652bf0fff91ee659396194fa5cf2ef861606dd7e2d9a138cd77fcad51d41",
+  "memo_bytes": 1048576,
+  "format_and_CLI_unchanged": true,
+  "experimental_local_only": true
+}

@@ -1,0 +1,40 @@
+{
+  "archive": "glyph-seven-lf-memo-candidate-final-linux-x86_64.tar.gz",
+  "archive_bytes": 73166968,
+  "archive_sha256": "dd0b6d16f739f8468bd119de400ebbb399fa6c55590abb2f98639cd5c9a3a492",
+  "native_sha256": "ea6eb68f4556673464a992d449b8f91fe145121010208844a71b1ece9e8bf347",
+  "source_sha256": "d53b22df62334f17c1f5f9c729b0f2afac470067f240677fceb078d46931a6d0",
+  "previous_source_sha256": "435848c2b262cf7474ed0c82ee96798497fb0241cc233e350d359cb24267f3de",
+  "compile_argv": [
+    "g++",
+    "-std=c++17",
+    "-O2",
+    "-static",
+    "-s",
+    "src/rlbwt_full_query_locate_server_v1.cpp",
+    "-o",
+    "rlbwt_full_query_locate_server_v1"
+  ],
+  "accepted_operations": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    24
+  ],
+  "manual_acceptance_date": "2026-12-06",
+  "manual_passed": 7,
+  "manual_exit_code": 0,
+  "archive_repacked": false,
+  "files": {
+    "run.py": "067e5849b210f8001b368627b26edc5a701a91315c50ae2f6e9b79eda3528015",
+    "profile.json": "dfbceffbc11936e8d0e59a5b87c714a76fb113e550c28123b1dc7bce80f8da62",
+    "ACCEPTANCE.json": "f4c4599066f20e9379f2a4cc79f106d244eb5a156cf196bc452258f986ab32b2",
+    "FILES.json": "ecd0123c4c593b6c166bc074a6d1953810065b78f598394a43fec18013f8b285",
+    "CANDIDATE_CHANGE.json": "9ab92573b5068e4870049e3d496097104fcc06783c306225161114e8c5a025cf",
+    "candidate-source/rlbwt_full_query_locate_server_v1.cpp": "d53b22df62334f17c1f5f9c729b0f2afac470067f240677fceb078d46931a6d0",
+    "candidate-source/candidate.patch": "4ff2652bf0fff91ee659396194fa5cf2ef861606dd7e2d9a138cd77fcad51d41"
+  }
+}

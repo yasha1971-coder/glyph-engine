@@ -1,0 +1,36 @@
+--- a/src/rlbwt_full_query_locate_server_v1.cpp
++++ b/src/rlbwt_full_query_locate_server_v1.cpp
+@@ -27,6 +27,8 @@
+     uint32_t rank_step = 0;
+     uint64_t record_count = 0;
+     std::vector<uint8_t> rlb_data;
++    // Exact, bounded LF memo for this immutable loaded index: 65536 x 16 bytes.
++    mutable std::vector<std::pair<uint64_t, uint64_t>> lf_memo;
+     std::vector<RankRecord> records;
+     std::vector<uint64_t> raw_positions;
+     std::array<uint64_t, 256> freq{};
+@@ -108,6 +110,7 @@
+ 
+ static void load_rlbwt(RLBWTCore& core, const std::string& path) {
+     core.rlb_data = read_file(path);
++    core.lf_memo.assign(65536, {UINT64_MAX, 0});
+ 
+     if (core.rlb_data.size() < RLB_HEADER_BYTES) throw std::runtime_error("RLB1 too small");
+     if (std::string(reinterpret_cast<char*>(core.rlb_data.data()), 4) != "RLB1") {
+@@ -308,8 +311,14 @@
+ }
+ 
+ static uint64_t lf(const RLBWTCore& core, uint64_t i) {
+-    uint8_t c = symbol_at(core, i);
+-    return core.C[c] + rank_symbol(core, c, i);
++    if (i >= core.raw_len) throw std::runtime_error("symbol_at pos >= raw_len");
++    const size_t slot = static_cast<size_t>((i * 11400714819323198485ULL) >> 48);
++    auto& entry = core.lf_memo[slot];
++    if (entry.first == i) return entry.second;
++    const uint8_t c = symbol_at(core, i);
++    const uint64_t next = core.C[c] + rank_symbol(core, c, i);
++    entry = {i, next};
++    return next;
+ }
+ 
+ static uint64_t locate_one(const RLBWTCore& core, const LocateCore& loc, uint64_t idx, uint64_t& steps) {

@@ -1,0 +1,362 @@
+{
+  "ACCEPTANCE.json": {
+    "bytes": 1191,
+    "sha256": "f4c4599066f20e9379f2a4cc79f106d244eb5a156cf196bc452258f986ab32b2"
+  },
+  "CANDIDATE_CHANGE.json": {
+    "bytes": 589,
+    "sha256": "9ab92573b5068e4870049e3d496097104fcc06783c306225161114e8c5a025cf"
+  },
+  "INPUTS.json": {
+    "bytes": 998,
+    "sha256": "b3bf5c41c5e11e15ae861ea4ae4440661c63b85426f7f4c08b8c2bf106a5689a"
+  },
+  "README_RU.md": {
+    "bytes": 3459,
+    "sha256": "52676eb20b871aba7ddcbd52f9df5ea28a0552f20fd297984f504fb52957d557"
+  },
+  "candidate-source/candidate.patch": {
+    "bytes": 1517,
+    "sha256": "4ff2652bf0fff91ee659396194fa5cf2ef861606dd7e2d9a138cd77fcad51d41"
+  },
+  "candidate-source/rlbwt_full_query_locate_server_v1.cpp": {
+    "bytes": 15997,
+    "sha256": "d53b22df62334f17c1f5f9c729b0f2afac470067f240677fceb078d46931a6d0"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/FILES.json": {
+    "bytes": 3692,
+    "sha256": "f75b6c80c62ccccc168915902c3d3e7af2fadc06744b05edb71d3546dd234c09"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/PINNED.json": {
+    "bytes": 2925,
+    "sha256": "892157c7552537c57cf7c442f65e9da2f289cbf7f41e4c6cec7f68f8b4715259"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/PUBLIC_NUMBERS.json": {
+    "bytes": 1273,
+    "sha256": "8d0e066b20068b67ac09eb72b3c3be20b0873ae3cfb115f9505604bcc1c3f7e2"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/README_EN.md": {
+    "bytes": 2851,
+    "sha256": "5ae195d989593d9ec77052e78754639d0aec956ef549d1f8d0a3c22980218ab0"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/README_RU.md": {
+    "bytes": 4846,
+    "sha256": "ce5eaf6e76a7633cd466e35ce7566d78ac4c425451e965f24f20191881095454"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/SOURCE_COMMIT.json": {
+    "bytes": 961,
+    "sha256": "c160ce28b64f6b7077c5b28a39bd1d513ebff91e4b16f6b85e405c31f6711f88"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/BSC_LICENSE.txt": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/RUN.sh": {
+    "bytes": 366,
+    "sha256": "1b3304e29c4d39185c904b0868bff21c9dd331e1419bba6db67a060fd3a4829f"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/TRUSTED.json": {
+    "bytes": 5834,
+    "sha256": "8d8db0d845d88fb194aa1093ad2e9bac51ca087d5a77e5cce90f8ab8e470e726"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/base.tar.bsc": {
+    "bytes": 13726532,
+    "sha256": "a36ca05266732c03adf0d564f367ba92438739e7b2bb914df74177449d1a5409"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/base.tar.bsc.sha256": {
+    "bytes": 79,
+    "sha256": "5d8fc65efee1e1ca0e0a2bc814f3d87af7f66d48c6242a936d7ab6978066a609"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/bsc-decoder": {
+    "bytes": 390736,
+    "sha256": "48db65f74c415715688471482dfd75acb9ace9743b7c134e0d34d661eccd2a12"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/CPython/handoff.py": {
+    "bytes": 15465,
+    "sha256": "97c0908745d959c8c0a8d0da4a3e273a4fc65e07cf1dcb51dbce69c0d99bb297"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/BSC_LICENSE.txt": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/RUN.sh": {
+    "bytes": 366,
+    "sha256": "40262c683ebf7aac67eeed957aa425e9c48390a97843dc9c054ece665ed28579"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/TRUSTED.json": {
+    "bytes": 5831,
+    "sha256": "6f87d0f49f92e643867d97aa06e587e6faef27f585cd34b0f6c91d1678799e4a"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/base.tar.bsc": {
+    "bytes": 6286154,
+    "sha256": "60fb69518e7b2a44bd39a6f2955c1f0b1375396705fc70811658b90cdbb74a52"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/base.tar.bsc.sha256": {
+    "bytes": 79,
+    "sha256": "493cb551709e1bc017297fe02203f744278c872ae344dc037af0ae92015ded8b"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/bsc-decoder": {
+    "bytes": 390736,
+    "sha256": "48db65f74c415715688471482dfd75acb9ace9743b7c134e0d34d661eccd2a12"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/deliveries/Git/handoff.py": {
+    "bytes": 15465,
+    "sha256": "97c0908745d959c8c0a8d0da4a3e273a4fc65e07cf1dcb51dbce69c0d99bb297"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/demo.py": {
+    "bytes": 6147,
+    "sha256": "7fcffe001b552ac4abc96bcedbf1f6ebeab0924b96385845c7858c07d3d87257"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/extras/glyph-search": {
+    "bytes": 9455,
+    "sha256": "134ba2067c39baab6d25975694e3fa5d9c143f1c6ae30f222aa60fa1cb4b7d87"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/fixtures/CPython-capsule.json": {
+    "bytes": 2550,
+    "sha256": "337b1796b4879e2e3dc56d24ccdb60c5626233e787051fc630d67e88dff06d02"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/fixtures/Git-capsule.json": {
+    "bytes": 2554,
+    "sha256": "9b5d3dde1f5e92def17b2c2961857a776f51c3bcfccdcf0d9970734643f60c0a"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/manual_check.py": {
+    "bytes": 3974,
+    "sha256": "b0c758f5f52880696ddb6e3498c5ab2fc60b8204f9e93e18521b934430ba3a7f"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/requests/CPython.json": {
+    "bytes": 135,
+    "sha256": "f8b1e022a0865a9e9b81952e9573651b1db63b8c5a65ebd99f42a3b510e8e032"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/requests/Git.json": {
+    "bytes": 143,
+    "sha256": "189234606f071289407ca3d7348b093caa6b2f15a692a76663a16803daa62c6e"
+  },
+  "glyph-01-02-03-04-24-user-linux-x86_64/samples/codec.bin": {
+    "bytes": 141312,
+    "sha256": "b0b10e243d13ebc6d43af424ec445098721221837edc3c21e04ab4db85cec24a"
+  },
+  "glyph05-user-linux-x86_64/FILES.json": {
+    "bytes": 3124,
+    "sha256": "dfdaea36b118d646ba3f07dd61b80486339dc665d489067560722585006982d3"
+  },
+  "glyph05-user-linux-x86_64/README_RU.md": {
+    "bytes": 6471,
+    "sha256": "3199b0fc1d0391a1933ccdfce0dec439485aec253fae9b9d1012856ff30108c7"
+  },
+  "glyph05-user-linux-x86_64/SOURCE_COMMIT.json": {
+    "bytes": 402,
+    "sha256": "5e0e30fbb34f53e0b1df06cf81767a6ef190db8ed43c585df73bd4d8a5758952"
+  },
+  "glyph05-user-linux-x86_64/TRANSFER_SIZES.json": {
+    "bytes": 289,
+    "sha256": "e90f1bf2d8749491d22b2dce5feed6c0cc7f60a30b5ae5bec668e448eeae06e7"
+  },
+  "glyph05-user-linux-x86_64/demo.py": {
+    "bytes": 6848,
+    "sha256": "fda1672bdda5d97bbee066d1a1bddd22c408853b78be7fd2b84c251210c362c3"
+  },
+  "glyph05-user-linux-x86_64/example-source/compat/msvc.h": {
+    "bytes": 823,
+    "sha256": "cf31461430eb50d993ae6a9ef99de050c498af019a4efccf1b305045c415e8e6"
+  },
+  "glyph05-user-linux-x86_64/examples/chain-capsule.json": {
+    "bytes": 2554,
+    "sha256": "9b5d3dde1f5e92def17b2c2961857a776f51c3bcfccdcf0d9970734643f60c0a"
+  },
+  "glyph05-user-linux-x86_64/extract_finding.py": {
+    "bytes": 3661,
+    "sha256": "3bcbdcac368a1c60d2eaebf701ad5112423588708a0d47f26b49b4ec93d68770"
+  },
+  "glyph05-user-linux-x86_64/licenses/CORPUS_SOURCE.json": {
+    "bytes": 381,
+    "sha256": "5c47fe6f0ad6ca16d8f11eae745b41faf36c39c62e7f25466f55f3e6b8559733"
+  },
+  "glyph05-user-linux-x86_64/licenses/Git-COPYING.txt": {
+    "bytes": 18765,
+    "sha256": "5b2198d1645f767585e8a88ac0499b04472164c0d2da22e75ecf97ef443ab32e"
+  },
+  "glyph05-user-linux-x86_64/meta/DEMO_PINS.json": {
+    "bytes": 1505,
+    "sha256": "501fa4d64c9c058d4fdf9f3c9807d6e12c66dcb319911aa0b50cff36a22398b6"
+  },
+  "glyph05-user-linux-x86_64/packets/from-chain/finding.json": {
+    "bytes": 152,
+    "sha256": "e79de6ad65cd69d11a438e9533ed19b84e8f5eb41403d69dc40f122eee8b450f"
+  },
+  "glyph05-user-linux-x86_64/packets/from-chain/finding.json.sha256": {
+    "bytes": 79,
+    "sha256": "6b18c425217578a485c30184a1963ed345010d3107b5f14b09fba25647917986"
+  },
+  "glyph05-user-linux-x86_64/packets/standalone/finding.json": {
+    "bytes": 152,
+    "sha256": "e79de6ad65cd69d11a438e9533ed19b84e8f5eb41403d69dc40f122eee8b450f"
+  },
+  "glyph05-user-linux-x86_64/packets/standalone/finding.json.sha256": {
+    "bytes": 79,
+    "sha256": "6b18c425217578a485c30184a1963ed345010d3107b5f14b09fba25647917986"
+  },
+  "glyph05-user-linux-x86_64/provenance/CHAIN.json": {
+    "bytes": 1565,
+    "sha256": "d9ec7cff28a088fa2b0b63219b086616cccb69c9945bf6d93f871e9b5f3f51c6"
+  },
+  "glyph05-user-linux-x86_64/toolkit/CHECKSUMS.sha256": {
+    "bytes": 401,
+    "sha256": "1dd5e9fdf014f849cfd553adc0271ab581658c09eff3ee4008fd734957bb6043"
+  },
+  "glyph05-user-linux-x86_64/toolkit/LICENSE": {
+    "bytes": 11560,
+    "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+  },
+  "glyph05-user-linux-x86_64/toolkit/README.txt": {
+    "bytes": 166,
+    "sha256": "fc21e58ed9d93f336553a1d252769bb7e0a0a65811eac8990cb059b17a49c7fd"
+  },
+  "glyph05-user-linux-x86_64/toolkit/SOURCE.json": {
+    "bytes": 254,
+    "sha256": "4ea5fdc413b9ca26559a12f63fd411ae631bab5b769469a910c8b804ddbc678a"
+  },
+  "glyph05-user-linux-x86_64/toolkit/replay_evidence_v1.py": {
+    "bytes": 1478,
+    "sha256": "440a6259f53895df45951ab58be703561bfbb66eb9ebe421e94a576d8d58001f"
+  },
+  "glyph05-user-linux-x86_64/toolkit/verify_finding.py": {
+    "bytes": 6295,
+    "sha256": "ba0e161dc5376e2f2df609bbe2c02b091e01b6fcc7d598fc1e8e8e18b3f4e2d8"
+  },
+  "glyph05-user-linux-x86_64/trusted/documents.json": {
+    "bytes": 594760,
+    "sha256": "89605b49c1ded32cb0eb04d1eebabc07fd5a06aaa460c4d9bcb7d03ad6b3d8c2"
+  },
+  "glyph05-user-linux-x86_64/trusted/manifest.sha256": {
+    "bytes": 64,
+    "sha256": "d7ebe47215e9c7b1ba9623c2e106e5ef06ce9b1a2a5693a2f02fd1700b5b99a4"
+  },
+  "glyph06-user-linux-x86_64/DEPENDENCIES.json": {
+    "bytes": 2267,
+    "sha256": "807ca10b736c43342b181e87777bbea4f4a7d75da9af1f996738daf7c5987942"
+  },
+  "glyph06-user-linux-x86_64/PROVENANCE.json": {
+    "bytes": 1052,
+    "sha256": "f3873ed32997899ccfd4f43b4dc34ad401a34cb847698752a6569b04ba1f9a32"
+  },
+  "glyph06-user-linux-x86_64/README_RU.md": {
+    "bytes": 4307,
+    "sha256": "6a4c48a14616ef6e2a2eb7abd4aee92046cbe897cd65284d9747e989f9c00bc2"
+  },
+  "glyph06-user-linux-x86_64/SHA256SUMS": {
+    "bytes": 2651,
+    "sha256": "f33b264cc238b9e5b1046a1ba2852d1093f22a278303a90523279684e0e84b9b"
+  },
+  "glyph06-user-linux-x86_64/bin/zstd": {
+    "bytes": 1022760,
+    "sha256": "7c5468b370f7c47eda07281e3437fafc568f95d10420051e3aa522709f9342c5"
+  },
+  "glyph06-user-linux-x86_64/check.py": {
+    "bytes": 3894,
+    "sha256": "65aacb400c51b2c04ceca6d1170d9a302c421a5fff9ee0d0edb7a7915cbfe190"
+  },
+  "glyph06-user-linux-x86_64/code/bench.py": {
+    "bytes": 9786,
+    "sha256": "8a5ec5865e08c3a770a65de1cc95833a98afc857614d31f09d4727f2a3c61518"
+  },
+  "glyph06-user-linux-x86_64/data/corpus.tar.zst": {
+    "bytes": 14491413,
+    "sha256": "6775f6f5b2943d3c7075b3a5be8fbe8ed099cb9acfd1ce8890f26d27c37bfa4f"
+  },
+  "glyph06-user-linux-x86_64/data/index/bwt.rlbwt": {
+    "bytes": 33715737,
+    "sha256": "dc7c1f8e1bd88a5ee05f66e622f8267f0737a02ab34c8216f662da29aa397a3c"
+  },
+  "glyph06-user-linux-x86_64/data/index/bwt.rlbwt.rank": {
+    "bytes": 13996420,
+    "sha256": "e84799640500faac2fe9794e12c712bd164a56884b412ed8d8352cf29ea3f7ec"
+  },
+  "glyph06-user-linux-x86_64/data/index/locate_core_s128.bin": {
+    "bytes": 1728932,
+    "sha256": "69d7de6411a82812a79615a2301347f9943e266af5b0866d4fac1b82b595ac0c"
+  },
+  "glyph06-user-linux-x86_64/data/index/manifest.json": {
+    "bytes": 589,
+    "sha256": "4fe418b89906ba6bb1b4ffb38637fbc1203e44596eab1d69a013a8573b4149aa"
+  },
+  "glyph06-user-linux-x86_64/licenses/OpenSSL-LICENSE.txt": {
+    "bytes": 10175,
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  "glyph06-user-linux-x86_64/licenses/ugrep-LICENSE.txt": {
+    "bytes": 1540,
+    "sha256": "486e9ad9225c5feca0477696ce84d42368680a06e36fbbb0f0cb14d1a2aa641f"
+  },
+  "glyph06-user-linux-x86_64/licenses/zstd-copyright": {
+    "bytes": 5389,
+    "sha256": "35e85e8e9bbb71492c5f5dddf39ed65b68775a02ad8d710c25d097b497f06c49"
+  },
+  "glyph06-user-linux-x86_64/protocol/ADMITTED.json": {
+    "bytes": 1009104,
+    "sha256": "0cc50d42480807431c33ac8fc9951c69f4f13e261517c8643fea825a7730647b"
+  },
+  "glyph06-user-linux-x86_64/protocol/EXCLUDED.json": {
+    "bytes": 12841,
+    "sha256": "7dae0d3bf0a7de5d3e1cba854b0b0386eebcf77650595417fa718c117df06021"
+  },
+  "glyph06-user-linux-x86_64/protocol/ORACLE.json": {
+    "bytes": 2305,
+    "sha256": "2c811d9cddb363f7e5650590cc167eddb56dd1f1bdde859fcf0c7f1d270b6122"
+  },
+  "glyph06-user-linux-x86_64/protocol/PROFILE.json": {
+    "bytes": 1287,
+    "sha256": "9778c60619e6c42f027dee101c949813a00bc3b6c3d35c325793f0be3ae3bbba"
+  },
+  "glyph06-user-linux-x86_64/protocol/SOFTWARE_LOCK.json": {
+    "bytes": 4967,
+    "sha256": "ed56a4fe5b54c717bc405ba728279cf934338bffc89c2ee4f683dd8f38154c6e"
+  },
+  "glyph06-user-linux-x86_64/sources/openssl-3.1.2.zip": {
+    "bytes": 18626712,
+    "sha256": "c2722c5864e7c0cfb7fdd08c84ef183ee1e891dc9d3cb0d29932a5b8542dc566"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/LICENSE": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/THIRD_PARTY_NOTICES.md": {
+    "bytes": 315,
+    "sha256": "3a13eb917b7493b498944e07e2a3bd0f10d217e3ac186c7657780b573e5e2fa8"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/build/rlbwt_full_query_locate_server_v1": {
+    "bytes": 1895056,
+    "sha256": "ea6eb68f4556673464a992d449b8f91fe145121010208844a71b1ece9e8bf347"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/glyph-search": {
+    "bytes": 9455,
+    "sha256": "134ba2067c39baab6d25975694e3fa5d9c143f1c6ae30f222aa60fa1cb4b7d87"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/licenses/libc6-copyright": {
+    "bytes": 26462,
+    "sha256": "d3c95b56fa33e28b57860580f0baf4e4f4de2a268a2b80f1d031a5191bade265"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/licenses/libgcc-s1-copyright": {
+    "bytes": 69004,
+    "sha256": "20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/licenses/libsais-LICENSE": {
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  "glyph06-user-linux-x86_64/tools/glyph/licenses/libstdc++6-copyright": {
+    "bytes": 69004,
+    "sha256": "20390f8a6f3b1e4d7cb45dd8652dabb259bbef688cbad839bcdb0b9ba7252f79"
+  },
+  "glyph06-user-linux-x86_64/tools/ugrep/bin/ugrep": {
+    "bytes": 1546768,
+    "sha256": "ca6b7a980f26b3c09e552a1eca94971c9d86d778d48549a3c016ca9eb4e49513"
+  },
+  "profile.json": {
+    "bytes": 540,
+    "sha256": "dfbceffbc11936e8d0e59a5b87c714a76fb113e550c28123b1dc7bce80f8da62"
+  },
+  "run.py": {
+    "bytes": 3363,
+    "sha256": "067e5849b210f8001b368627b26edc5a701a91315c50ae2f6e9b79eda3528015"
+  }
+}
