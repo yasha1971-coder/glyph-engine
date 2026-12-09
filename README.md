@@ -20,6 +20,30 @@ GLYPH is designed for fixed corpora that have become archives, evidence
 objects, reference datasets, or other immutable inputs where reproducibility
 matters more than ranking or semantic similarity.
 
+## Run the seven-operation Linux kit
+
+Download and extract the Linux archive from the
+[accepted pre-release](https://github.com/yasha1971-coder/glyph-engine/releases/tag/glyph-01-02-03-04-05-06-24-v0.1.0-rc1).
+No compilation is required.
+
+Tested on Ubuntu 24.04 x86-64 with Python 3.12+ and working `bubblewrap`.
+
+From the extracted `glyph-monolit` directory, run:
+
+```bash
+python3 -B run.py all
+```
+
+Expected: `OVERALL PASS operations=7/7 exit=0`.
+
+Run one operation, for example:
+
+```bash
+python3 -B run.py 6
+```
+
+Available operation numbers: `1`, `2`, `3`, `4`, `5`, `6`, and `24`.
+
 ## Tool 01 · glyph-evidence
 
 Give a colleague an exact byte-search result they can replay offline against
